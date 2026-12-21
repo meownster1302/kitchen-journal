@@ -1,0 +1,755 @@
+[
+  {
+    "id": "chilli-oil-egg-toast",
+    "name": "Chilli-Oil Egg Toast",
+    "protein": "egg",
+    "meals": [
+      "breakfast"
+    ],
+    "prepMin": 10,
+    "tags": [
+      "10 min"
+    ],
+    "batchPrep": false,
+    "eggPrep": "fresh",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2
+      },
+      {
+        "id": "egg",
+        "qty": 3
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 3
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Toast the bread on a dry tawa until crisp.",
+      "Warm the chilli oil, soften the onion for 1 min, then soft-scramble the eggs with salt.",
+      "Pile onto toast, crack pepper over, finish with a drizzle of the oil left in the pan."
+    ]
+  },
+  {
+    "id": "capsicum-omelette-toast",
+    "name": "Capsicum Onion Omelette & Toast",
+    "protein": "egg",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "prepMin": 12,
+    "tags": [
+      "12 min"
+    ],
+    "batchPrep": false,
+    "eggPrep": "fresh",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 3
+      },
+      {
+        "id": "bread",
+        "qty": 2
+      },
+      {
+        "id": "onion",
+        "qty": 30
+      },
+      {
+        "id": "capsicum",
+        "qty": 40
+      },
+      {
+        "id": "garlic",
+        "qty": 4
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 3
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Whisk eggs with salt and pepper.",
+      "Sauté onion, capsicum and garlic in chilli oil for 2 min.",
+      "Pour in eggs, cook on low until just set, fold. Serve with toast."
+    ]
+  },
+  {
+    "id": "boiled-egg-mayo-sandwich",
+    "name": "Boiled Egg Mayo Sandwich",
+    "protein": "egg",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "prepMin": 8,
+    "tags": [
+      "Batch Prep",
+      "8 min"
+    ],
+    "batchPrep": true,
+    "eggPrep": "boil",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2
+      },
+      {
+        "id": "egg",
+        "qty": 3
+      },
+      {
+        "id": "mayo",
+        "qty": 10
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      },
+      {
+        "id": "salt",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Use 3 pre-boiled eggs: peel and roughly mash.",
+      "Fold in mayo (measure 10 g — about 2/3 tbsp), finely chopped onion, salt and plenty of pepper.",
+      "Spread between bread just before eating so it stays crisp."
+    ]
+  },
+  {
+    "id": "garlic-capsicum-egg-pasta",
+    "name": "Garlic Capsicum Egg Pasta",
+    "protein": "egg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 20,
+    "tags": [
+      "Batch Prep",
+      "20 min"
+    ],
+    "batchPrep": true,
+    "eggPrep": "scramble",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 65
+      },
+      {
+        "id": "egg",
+        "qty": 3
+      },
+      {
+        "id": "capsicum",
+        "qty": 45
+      },
+      {
+        "id": "garlic",
+        "qty": 6
+      },
+      {
+        "id": "onion",
+        "qty": 25
+      },
+      {
+        "id": "cheese_sauce",
+        "qty": 12
+      },
+      {
+        "id": "oregano",
+        "qty": 1
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 2
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Boil pasta in salted water until al dente; keep 2 tbsp pasta water.",
+      "Sizzle garlic in chilli oil, add onion and capsicum for 2 min.",
+      "Scramble the eggs into the pan, toss with pasta, oregano and a splash of pasta water.",
+      "Pack the cheese sauce separately; stir through after reheating."
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "name": "Egg Fried Rice",
+    "protein": "egg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 15,
+    "tags": [
+      "Batch Prep",
+      "15 min"
+    ],
+    "batchPrep": true,
+    "eggPrep": "scramble",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 55
+      },
+      {
+        "id": "egg",
+        "qty": 4
+      },
+      {
+        "id": "onion",
+        "qty": 30
+      },
+      {
+        "id": "capsicum",
+        "qty": 35
+      },
+      {
+        "id": "garlic",
+        "qty": 6
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 4
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Use day-old cooked rice (≈165 g cooked) — fresh rice turns mushy.",
+      "High heat: chilli oil, garlic, onion, capsicum for 1 min.",
+      "Push aside, scramble eggs, then toss everything with salt and pepper until the rice crackles."
+    ]
+  },
+  {
+    "id": "cheesy-egg-rice-bowl",
+    "name": "Cheesy Scrambled Egg Rice Bowl",
+    "protein": "egg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 12,
+    "tags": [
+      "12 min"
+    ],
+    "batchPrep": false,
+    "eggPrep": "fresh",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 50
+      },
+      {
+        "id": "egg",
+        "qty": 4
+      },
+      {
+        "id": "cheese_sauce",
+        "qty": 20
+      },
+      {
+        "id": "capsicum",
+        "qty": 30
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "oregano",
+        "qty": 1
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 2
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      },
+      {
+        "id": "salt",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Warm the cooked rice.",
+      "Soften onion and capsicum in chilli oil; add eggs and scramble softly.",
+      "Spoon over rice, drizzle warm cheese sauce, finish with oregano and pepper."
+    ]
+  },
+  {
+    "id": "chilli-garlic-marinated-egg-rice",
+    "name": "Chilli-Garlic Marinated Egg Rice",
+    "protein": "egg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 10,
+    "tags": [
+      "Batch Prep",
+      "10 min"
+    ],
+    "batchPrep": true,
+    "eggPrep": "marinate",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 55
+      },
+      {
+        "id": "egg",
+        "qty": 4
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 4
+      },
+      {
+        "id": "garlic",
+        "qty": 5
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Jammy-boil 4 eggs (7 min), peel, and marinate in chilli oil + grated garlic + salt overnight.",
+      "Slice over warm rice with raw onion and the marinade spooned on top."
+    ]
+  },
+  {
+    "id": "egg-mayo-pasta-salad",
+    "name": "Oregano Egg Mayo Pasta Salad",
+    "protein": "egg",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 15,
+    "tags": [
+      "Batch Prep",
+      "Eat cold"
+    ],
+    "batchPrep": true,
+    "eggPrep": "boil",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 60
+      },
+      {
+        "id": "egg",
+        "qty": 3
+      },
+      {
+        "id": "mayo",
+        "qty": 12
+      },
+      {
+        "id": "capsicum",
+        "qty": 40
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "oregano",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      }
+    ],
+    "steps": [
+      "Boil pasta, rinse under cold water, drain well.",
+      "Chop boiled eggs, capsicum and onion; toss with pasta, oregano, salt and pepper.",
+      "Keep mayo in a small pot; mix in right before eating."
+    ]
+  },
+  {
+    "id": "creamy-cheese-chicken-rice",
+    "name": "Creamy Cheese Chicken Rice",
+    "protein": "chicken",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 25,
+    "tags": [
+      "Batch Prep",
+      "25 min"
+    ],
+    "batchPrep": true,
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 85
+      },
+      {
+        "id": "chicken",
+        "qty": 90
+      },
+      {
+        "id": "cheese_sauce",
+        "qty": 20
+      },
+      {
+        "id": "capsicum",
+        "qty": 20
+      },
+      {
+        "id": "onion",
+        "qty": 25
+      },
+      {
+        "id": "garlic",
+        "qty": 5
+      },
+      {
+        "id": "oregano",
+        "qty": 1
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 3
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Use batch-cooked diced chicken and cooked rice.",
+      "Warm garlic, onion and capsicum in chilli oil, add chicken.",
+      "Stir in cheese sauce with a splash of water until glossy; serve over rice with oregano."
+    ]
+  },
+  {
+    "id": "pepper-chicken-mayo-toast",
+    "name": "Pepper Chicken Mayo Toast",
+    "protein": "chicken",
+    "meals": [
+      "breakfast",
+      "lunch"
+    ],
+    "prepMin": 8,
+    "tags": [
+      "Batch Prep",
+      "8 min"
+    ],
+    "batchPrep": true,
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2
+      },
+      {
+        "id": "chicken",
+        "qty": 75
+      },
+      {
+        "id": "mayo",
+        "qty": 10
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "pepper",
+        "qty": 1
+      },
+      {
+        "id": "salt",
+        "qty": 0.5
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 2
+      }
+    ],
+    "steps": [
+      "Shred batch-cooked chicken; toss with pepper and finely chopped onion.",
+      "Toast bread, spread measured mayo, pile chicken on, drizzle chilli oil."
+    ]
+  },
+  {
+    "id": "garlic-herb-chicken-pasta",
+    "name": "Garlic Herb Chicken Pasta",
+    "protein": "chicken",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 20,
+    "tags": [
+      "Batch Prep",
+      "20 min"
+    ],
+    "batchPrep": true,
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 65
+      },
+      {
+        "id": "chicken",
+        "qty": 100
+      },
+      {
+        "id": "garlic",
+        "qty": 8
+      },
+      {
+        "id": "oregano",
+        "qty": 1.5
+      },
+      {
+        "id": "capsicum",
+        "qty": 30
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 4
+      },
+      {
+        "id": "cheese_sauce",
+        "qty": 10
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Boil pasta al dente; save a splash of water.",
+      "Sizzle lots of garlic in chilli oil, add capsicum and cooked chicken.",
+      "Toss with pasta, oregano and pasta water; a small spoon of cheese sauce to finish."
+    ]
+  },
+  {
+    "id": "chilli-garlic-chicken-bowl",
+    "name": "Chilli-Garlic Chicken Rice Bowl",
+    "protein": "chicken",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 15,
+    "tags": [
+      "Batch Prep",
+      "15 min"
+    ],
+    "batchPrep": true,
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 85
+      },
+      {
+        "id": "chicken",
+        "qty": 70
+      },
+      {
+        "id": "egg",
+        "qty": 1
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 4
+      },
+      {
+        "id": "garlic",
+        "qty": 6
+      },
+      {
+        "id": "onion",
+        "qty": 25
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      }
+    ],
+    "steps": [
+      "Fry garlic and onion in chilli oil until golden, toss in cooked chicken.",
+      "Serve over rice, topped with a fried egg cooked fresh."
+    ],
+    "eggPrep": "fresh"
+  },
+  {
+    "id": "chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "protein": "chicken",
+    "meals": [
+      "lunch",
+      "dinner"
+    ],
+    "prepMin": 15,
+    "tags": [
+      "Batch Prep",
+      "15 min"
+    ],
+    "batchPrep": true,
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 85
+      },
+      {
+        "id": "chicken",
+        "qty": 70
+      },
+      {
+        "id": "egg",
+        "qty": 1
+      },
+      {
+        "id": "onion",
+        "qty": 25
+      },
+      {
+        "id": "capsicum",
+        "qty": 20
+      },
+      {
+        "id": "garlic",
+        "qty": 5
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 4
+      },
+      {
+        "id": "salt",
+        "qty": 1
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "High heat: chilli oil, garlic, onion, capsicum.",
+      "Add day-old rice and cooked chicken; push aside, scramble the egg, toss together."
+    ],
+    "eggPrep": "scramble"
+  },
+  {
+    "id": "chicken-egg-scramble-toast",
+    "name": "Chicken & Egg Scramble Toast",
+    "protein": "chicken",
+    "meals": [
+      "breakfast"
+    ],
+    "prepMin": 10,
+    "tags": [
+      "10 min"
+    ],
+    "batchPrep": false,
+    "eggPrep": "fresh",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2
+      },
+      {
+        "id": "egg",
+        "qty": 2
+      },
+      {
+        "id": "chicken",
+        "qty": 50
+      },
+      {
+        "id": "onion",
+        "qty": 20
+      },
+      {
+        "id": "chilli_oil",
+        "qty": 3
+      },
+      {
+        "id": "pepper",
+        "qty": 0.5
+      },
+      {
+        "id": "salt",
+        "qty": 0.5
+      }
+    ],
+    "steps": [
+      "Warm shredded batch chicken with onion in chilli oil.",
+      "Add eggs, scramble softly, season, pile onto toast."
+    ]
+  }
+]

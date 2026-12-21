@@ -1,0 +1,28 @@
+{
+  "A": {
+    "label": "Week A",
+    "name": "Egg Week",
+    "days": {
+      "Mon": { "breakfast": "chilli-oil-egg-toast", "lunch": "egg-fried-rice", "dinner": "garlic-capsicum-egg-pasta" },
+      "Tue": { "breakfast": "boiled-egg-mayo-sandwich", "lunch": "garlic-capsicum-egg-pasta", "dinner": "chilli-garlic-marinated-egg-rice" },
+      "Wed": { "breakfast": "capsicum-omelette-toast", "lunch": "egg-fried-rice", "dinner": "egg-mayo-pasta-salad" },
+      "Thu": { "breakfast": "chilli-oil-egg-toast", "lunch": "chilli-garlic-marinated-egg-rice", "dinner": "egg-fried-rice" },
+      "Fri": { "breakfast": "boiled-egg-mayo-sandwich", "lunch": "egg-mayo-pasta-salad", "dinner": "cheesy-egg-rice-bowl" },
+      "Sat": { "breakfast": "capsicum-omelette-toast", "lunch": "garlic-capsicum-egg-pasta", "dinner": "egg-fried-rice" },
+      "Sun": { "breakfast": "chilli-oil-egg-toast", "lunch": "cheesy-egg-rice-bowl", "dinner": "chilli-garlic-marinated-egg-rice" }
+    }
+  },
+  "B": {
+    "label": "Week B",
+    "name": "Chicken Week",
+    "days": {
+      "Mon": { "breakfast": "chicken-egg-scramble-toast", "lunch": "chicken-fried-rice", "dinner": "creamy-cheese-chicken-rice" },
+      "Tue": { "breakfast": "pepper-chicken-mayo-toast", "lunch": "chilli-garlic-chicken-bowl", "dinner": "egg-fried-rice" },
+      "Wed": { "breakfast": "chicken-egg-scramble-toast", "lunch": "creamy-cheese-chicken-rice", "dinner": "chicken-fried-rice" },
+      "Thu": { "breakfast": "chilli-oil-egg-toast", "lunch": "chicken-fried-rice", "dinner": "chilli-garlic-chicken-bowl" },
+      "Fri": { "breakfast": "chicken-egg-scramble-toast", "lunch": "creamy-cheese-chicken-rice", "dinner": "chicken-fried-rice" },
+      "Sat": { "breakfast": "pepper-chicken-mayo-toast", "lunch": "chilli-garlic-chicken-bowl", "dinner": "egg-fried-rice" },
+      "Sun": { "breakfast": "chicken-egg-scramble-toast", "lunch": "chicken-fried-rice", "dinner": "chilli-garlic-chicken-bowl" }
+    }
+  }
+}
