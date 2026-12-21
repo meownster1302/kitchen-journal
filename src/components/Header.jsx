@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { MoreHorizontal, RotateCcw, CalendarX2 } from 'lucide-react';
 import { PillToggle } from './ui.jsx';
 
-export default function Header({ app, weekMeta }) {
+export default function Header({ app, weekMeta, showWeek = true }) {
   const { state, actions } = app;
   const [menu, setMenu] = useState(false);
   const ref = useRef(null);
@@ -48,7 +48,7 @@ export default function Header({ app, weekMeta }) {
               </button>
               <button
                 onClick={() => {
-                  if (confirm('Reset everything to default? This clears swaps, checklists, pantry toggles and custom recipes.')) {
+                  if (confirm('Reset everything to default? This clears swaps, checklists, pantry toggles, custom recipes, your progress log and workout ticks.')) {
                     actions.resetAll();
                     setMenu(false);
                   }
@@ -62,7 +62,7 @@ export default function Header({ app, weekMeta }) {
           )}
         </div>
       </div>
-      <PillToggle
+      {showWeek && <PillToggle
         className="mt-3"
         value={state.week}
         onChange={actions.setWeek}
@@ -70,7 +70,7 @@ export default function Header({ app, weekMeta }) {
           { value: 'A', label: 'Week A', sub: '· Egg Week' },
           { value: 'B', label: 'Week B', sub: '· Chicken Week' },
         ]}
-      />
+      />}
     </header>
   );
 }

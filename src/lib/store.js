@@ -3,6 +3,7 @@ import ingredients from '../data/ingredients.json';
 import seedRecipes from '../data/recipes.json';
 import plans from '../data/weeklyPlans.json';
 import { defaultOwned, indexById, resolvePlan } from './calc.js';
+import { todayISO, mondayOf } from './health.js';
 
 const KEY = 'kitchen-journal:v1';
 
@@ -16,6 +17,17 @@ const makeDefault = () => ({
   owned: defaultOwned(ingredients), // pantry toggles
   customRecipes: [],
   prepChecks: {}, // key `${week}-${session}` -> { taskId: true }
+  profile: {
+    name: '',
+    sex: 'female',
+    age: 24,
+    heightCm: 152.4, // 5 ft 0 in
+    activity: 'light',
+    goalKg: 57.8, // top of the WHO healthy-BMI range at this height
+    programStart: mondayOf(todayISO()),
+  },
+  logs: [{ id: 'start', date: todayISO(), weight: 70.45 }],
+  workoutChecks: {}, // `${absWeek}-${day}` -> { done: bool, ex: { exerciseId: true } }
 });
 
 function load() {
@@ -30,6 +42,9 @@ function load() {
       overrides: { ...d.overrides, ...parsed.overrides },
       checked: { ...d.checked, ...parsed.checked },
       owned: { ...d.owned, ...parsed.owned },
+      profile: { ...d.profile, ...parsed.profile },
+      logs: parsed.logs || d.logs,
+      workoutChecks: parsed.workoutChecks || {},
     };
   } catch {
     return makeDefault();
@@ -135,6 +150,37 @@ export function useAppState() {
     []
   );
 
+  const updateProfile = useCallback((patch) => setState((s) => ({ ...s, profile: { ...s.profile, ...patch } })), []);
+
+  const saveLog = useCallback((entry) => {
+    setState((s) => {
+      // one entry per date: replace same-date entries
+      const others = s.logs.filter((l) => l.id !== entry.id && l.date !== entry.date);
+      const logs = [...others, entry].sort((a, b) => a.date.localeCompare(b.date));
+      return { ...s, logs };
+    });
+  }, []);
+
+  const deleteLog = useCallback((id) => setState((s) => ({ ...s, logs: s.logs.filter((l) => l.id !== id) })), []);
+
+  const toggleWorkout = useCallback((key, exId, allIds) => {
+    setState((s) => {
+      const cur = s.workoutChecks[key] || { done: false, ex: {} };
+      let next;
+      if (exId) {
+        const ex = { ...cur.ex };
+        if (ex[exId]) delete ex[exId];
+        else ex[exId] = true;
+        const done = allIds ? allIds.every((id) => ex[id]) : cur.done;
+        next = { ...cur, ex, done };
+      } else {
+        const done = !cur.done;
+        next = { done, ex: allIds && done ? Object.fromEntries(allIds.map((i) => [i, true])) : allIds ? {} : cur.ex };
+      }
+      return { ...s, workoutChecks: { ...s.workoutChecks, [key]: next } };
+    });
+  }, []);
+
   const resetWeekPlan = useCallback(() => setState((s) => ({ ...s, overrides: { ...s.overrides, [s.week]: {} } })), []);
 
   const resetAll = useCallback(() => {
@@ -150,6 +196,7 @@ export function useAppState() {
     actions: {
       setWeek, setMeal, resetMeal, toggleChecked, clearChecked, toggleOwned,
       saveCustomRecipe, deleteCustomRecipe, togglePrep, resetPrep, resetWeekPlan, resetAll,
+      updateProfile, saveLog, deleteLog, toggleWorkout,
     },
   };
 }
