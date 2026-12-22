@@ -197,7 +197,7 @@ export function buildPrepSession(plan, week, sessionKey) {
     if (bread) parts.push(`${plural(bread, 'slice')} bread`);
     const sauces = [];
     if (mayo) sauces.push(`${g(mayo)} mayo`);
-    if (cheese) sauces.push(`${g(cheese)} cheese sauce`);
+    if (cheese) sauces.push(`${g(cheese)} cheese-chilli spread`);
     const isBox = recipe.batchPrep || rice > 0 || pasta > 0;
     if (isBox) boxes += 1;
     pots += sauces.length;
@@ -237,13 +237,14 @@ export const SHELF_NOTES = {
     ['Marinated eggs', 'Best within 4 days; keep fully submerged and turn once a day.'],
     ['Cooked rice & pasta', 'Fridge-safe 3–4 days. Reheat once only, until steaming, with a splash of water. For the Wednesday session, freeze the Sunday box and thaw it overnight.'],
     ['Egg fried rice / egg pasta', 'Eat within 3 days. Microwave covered, stir halfway.'],
-    ['Mayo & cheese sauce', 'Always in separate pots — mayo goes on cold, cheese sauce after reheating, so toast and pasta never go soggy.'],
+    ['Cheese & chilli spread', 'Always in a separate pot — spread it on cold toast, or stir it through pasta and rice after reheating, so nothing goes soggy. Keep the jar refrigerated once opened.'],
+    ['Korean chilli oil', 'Keep the jar sealed at room temperature away from the stove; spoon from the bottom to get the crunchy chilli bits.'],
   ],
   B: [
     ['Cooked chicken', 'Fridge-safe 3–4 days in sealed boxes. From the Wednesday session, freeze the Sat/Sun portions and thaw overnight in the fridge.'],
     ['Reheating chicken', 'Until piping hot all the way through (≈ 2 min in the microwave, stir halfway). Reheat once only.'],
     ['Cooked rice', 'Cool within 1 hour, refrigerate 3–4 days, reheat once with a splash of water.'],
     ['Eggs', 'Fried-egg toppings and scrambles are cooked fresh — they take 3 minutes and taste far better.'],
-    ['Mayo & cheese sauce', 'Pack in separate pots. Never heat mayo; stir cheese sauce in after the chicken rice is hot.'],
+    ['Cheese & chilli spread', 'Pack in a separate pot. Stir it into the chicken rice after it’s hot — it splits if boiled — and spread it cold on toast.'],
   ],
 };

@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import ingredients from '../data/ingredients.json';
 import seedRecipes from '../data/recipes.json';
 import plans from '../data/weeklyPlans.json';
-import { defaultOwned, indexById, resolvePlan } from './calc.js';
+import { defaultOwned, indexById, resolvePlan, diffSauces } from './calc.js';
 import { todayISO, mondayOf } from './health.js';
 
 const KEY = 'kitchen-journal:v1';
@@ -64,6 +64,8 @@ export function useAppState() {
 
   const recipes = useMemo(() => [...seedRecipes, ...state.customRecipes], [state.customRecipes]);
   const recipeMap = useMemo(() => indexById(recipes), [recipes]);
+  const recipeMapRef = useRef(recipeMap);
+  recipeMapRef.current = recipeMap;
   const plan = useMemo(
     () => resolvePlan(plans[state.week], state.overrides[state.week], recipeMap),
     [state.week, state.overrides, recipeMap]
@@ -77,6 +79,13 @@ export function useAppState() {
       const cur = s.overrides[w]?.[day]?.[meal] || {};
       const next = { ...cur, ...patch };
       const base = plans[w].days[day][meal];
+      // swapping to another recipe drops the old recipe's sauce tweaks unless new ones are passed
+      if (patch.recipeId && patch.recipeId !== (cur.recipeId || base) && !('sauces' in patch)) delete next.sauces;
+      if ('sauces' in patch) {
+        const recipe = recipeMapRef.current[next.recipeId || base];
+        next.sauces = diffSauces(recipe, { ...(cur.sauces || {}), ...patch.sauces });
+        if (!next.sauces) delete next.sauces;
+      }
       if (next.recipeId === base) delete next.recipeId;
       if (next.mult === 1) delete next.mult;
       const dayO = { ...(s.overrides[w]?.[day] || {}) };
@@ -126,7 +135,7 @@ export function useAppState() {
           overrides[w][day] = {};
           for (const [m, o] of Object.entries(meals)) {
             if (o.recipeId === id) {
-              const { recipeId, ...rest } = o;
+              const { recipeId, sauces, ...rest } = o;
               if (Object.keys(rest).length) overrides[w][day][m] = rest;
             } else overrides[w][day][m] = o;
           }

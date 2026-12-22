@@ -1,135 +1,331 @@
 [
   {
-    "id": "egg", "name": "Eggs", "category": "Protein", "unit": "pc", "per": 1,
-    "kcal": 72, "protein": 6.3, "carbs": 0.4, "fat": 4.8,
+    "id": "egg",
+    "name": "Eggs",
+    "category": "Protein",
+    "unit": "pc",
+    "per": 1,
+    "kcal": 72,
+    "protein": 6.3,
+    "carbs": 0.4,
+    "fat": 4.8,
     "packs": [
-      { "size": 6, "label": "6-egg pack", "price": 45 },
-      { "size": 12, "label": "12-egg tray", "price": 84 },
-      { "size": 30, "label": "30-egg tray", "price": 189 }
+      {
+        "size": 6,
+        "label": "6-egg pack",
+        "price": 45
+      },
+      {
+        "size": 12,
+        "label": "12-egg tray",
+        "price": 84
+      },
+      {
+        "size": 30,
+        "label": "30-egg tray",
+        "price": 189
+      }
     ],
-    "pantryEligible": false, "defaultOwned": false,
+    "pantryEligible": false,
+    "defaultOwned": false,
     "note": "Medium white eggs (~50 g edible). Local kirana / D-Mart, ~₹6.3 each by the tray."
   },
   {
-    "id": "chicken", "name": "Chicken breast (boneless)", "category": "Protein", "unit": "g", "per": 100,
-    "kcal": 120, "protein": 22.5, "carbs": 0, "fat": 2.6,
+    "id": "chicken",
+    "name": "Chicken breast (boneless)",
+    "category": "Protein",
+    "unit": "g",
+    "per": 100,
+    "kcal": 120,
+    "protein": 22.5,
+    "carbs": 0,
+    "fat": 2.6,
     "packs": [
-      { "size": 250, "label": "250 g pack", "price": 85 },
-      { "size": 500, "label": "500 g pack", "price": 160 },
-      { "size": 1000, "label": "1 kg pack", "price": 300 }
+      {
+        "size": 250,
+        "label": "250 g pack",
+        "price": 85
+      },
+      {
+        "size": 500,
+        "label": "500 g pack",
+        "price": 160
+      },
+      {
+        "size": 1000,
+        "label": "1 kg pack",
+        "price": 300
+      }
     ],
-    "pantryEligible": false, "defaultOwned": false,
+    "pantryEligible": false,
+    "defaultOwned": false,
     "note": "Raw weight. Neighbourhood meat shop boneless breast, ~₹300/kg."
   },
   {
-    "id": "bread", "name": "Whole wheat bread", "category": "Carbs", "unit": "slice", "per": 1,
-    "kcal": 68, "protein": 3.0, "carbs": 11.6, "fat": 0.9,
+    "id": "bread",
+    "name": "Whole wheat bread",
+    "category": "Carbs",
+    "unit": "slice",
+    "per": 1,
+    "kcal": 68,
+    "protein": 3.0,
+    "carbs": 11.6,
+    "fat": 0.9,
     "packs": [
-      { "size": 15, "label": "400 g loaf (~15 slices)", "price": 50 }
+      {
+        "size": 15,
+        "label": "400 g loaf (~15 slices)",
+        "price": 50
+      }
     ],
-    "pantryEligible": false, "defaultOwned": false,
+    "pantryEligible": false,
+    "defaultOwned": false,
     "note": "One slice ≈ 27 g (Modern / Britannia 100% whole wheat)."
   },
   {
-    "id": "pasta", "name": "Durum wheat pasta", "category": "Carbs", "unit": "g", "per": 100,
-    "kcal": 355, "protein": 13, "carbs": 72, "fat": 1.5,
+    "id": "pasta",
+    "name": "Durum wheat pasta",
+    "category": "Carbs",
+    "unit": "g",
+    "per": 100,
+    "kcal": 355,
+    "protein": 13,
+    "carbs": 72,
+    "fat": 1.5,
     "packs": [
-      { "size": 500, "label": "500 g pack", "price": 85 }
+      {
+        "size": 500,
+        "label": "500 g pack",
+        "price": 85
+      }
     ],
-    "pantryEligible": true, "defaultOwned": false,
+    "pantryEligible": true,
+    "defaultOwned": false,
     "note": "Dry weight. Store-brand durum penne / fusilli (D-Mart Premia, Del Monte on offer)."
   },
   {
-    "id": "rice", "name": "Rice (Sona Masoori)", "category": "Carbs", "unit": "g", "per": 100,
-    "kcal": 350, "protein": 7, "carbs": 78, "fat": 0.6,
+    "id": "rice",
+    "name": "Rice (Sona Masoori)",
+    "category": "Carbs",
+    "unit": "g",
+    "per": 100,
+    "kcal": 350,
+    "protein": 7,
+    "carbs": 78,
+    "fat": 0.6,
     "packs": [
-      { "size": 1000, "label": "1 kg bag", "price": 68 }
+      {
+        "size": 1000,
+        "label": "1 kg bag",
+        "price": 68
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
+    "pantryEligible": true,
+    "defaultOwned": true,
     "note": "Raw weight. Cooks up roughly 3× by weight."
   },
   {
-    "id": "onion", "name": "Onion", "category": "Veggies", "unit": "g", "per": 100,
-    "kcal": 40, "protein": 1.1, "carbs": 9.3, "fat": 0.1,
+    "id": "onion",
+    "name": "Onion",
+    "category": "Veggies",
+    "unit": "g",
+    "per": 100,
+    "kcal": 40,
+    "protein": 1.1,
+    "carbs": 9.3,
+    "fat": 0.1,
     "packs": [
-      { "size": 500, "label": "500 g", "price": 20 },
-      { "size": 1000, "label": "1 kg", "price": 38 }
+      {
+        "size": 500,
+        "label": "500 g",
+        "price": 20
+      },
+      {
+        "size": 1000,
+        "label": "1 kg",
+        "price": 38
+      }
     ],
-    "pantryEligible": false, "defaultOwned": false,
+    "pantryEligible": false,
+    "defaultOwned": false,
     "note": "1 medium onion ≈ 110 g."
   },
   {
-    "id": "garlic", "name": "Garlic", "category": "Veggies", "unit": "g", "per": 100,
-    "kcal": 149, "protein": 6.4, "carbs": 33, "fat": 0.5,
+    "id": "garlic",
+    "name": "Garlic",
+    "category": "Veggies",
+    "unit": "g",
+    "per": 100,
+    "kcal": 149,
+    "protein": 6.4,
+    "carbs": 33,
+    "fat": 0.5,
     "packs": [
-      { "size": 100, "label": "100 g", "price": 18 },
-      { "size": 250, "label": "250 g", "price": 40 }
+      {
+        "size": 100,
+        "label": "100 g",
+        "price": 18
+      },
+      {
+        "size": 250,
+        "label": "250 g",
+        "price": 40
+      }
     ],
-    "pantryEligible": false, "defaultOwned": false,
+    "pantryEligible": false,
+    "defaultOwned": false,
     "note": "1 clove ≈ 4 g."
   },
   {
-    "id": "capsicum", "name": "Capsicum (green)", "category": "Veggies", "unit": "g", "per": 100,
-    "kcal": 20, "protein": 0.9, "carbs": 4.6, "fat": 0.2,
+    "id": "capsicum",
+    "name": "Capsicum (green)",
+    "category": "Veggies",
+    "unit": "g",
+    "per": 100,
+    "kcal": 20,
+    "protein": 0.9,
+    "carbs": 4.6,
+    "fat": 0.2,
     "packs": [
-      { "size": 250, "label": "250 g", "price": 22 },
-      { "size": 500, "label": "500 g", "price": 40 }
+      {
+        "size": 250,
+        "label": "250 g",
+        "price": 22
+      },
+      {
+        "size": 500,
+        "label": "500 g",
+        "price": 40
+      }
     ],
-    "pantryEligible": false, "defaultOwned": false,
+    "pantryEligible": false,
+    "defaultOwned": false,
     "note": "1 medium capsicum ≈ 120 g."
   },
   {
-    "id": "mayo", "name": "Mayonnaise", "category": "Sauces & Spices", "unit": "g", "per": 100,
-    "kcal": 660, "protein": 1, "carbs": 4, "fat": 71,
+    "id": "mayo",
+    "name": "Mayonnaise",
+    "category": "Sauces & Spices",
+    "unit": "g",
+    "per": 100,
+    "kcal": 660,
+    "protein": 1,
+    "carbs": 4,
+    "fat": 71,
     "packs": [
-      { "size": 250, "label": "250 g jar", "price": 85 }
+      {
+        "size": 250,
+        "label": "250 g jar",
+        "price": 85
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
-    "note": "1 level tbsp ≈ 14 g ≈ 92 kcal — measure it."
+    "pantryEligible": true,
+    "defaultOwned": false,
+    "note": "Not in your pantry — only counts if you add it to a meal. 1 tbsp ≈ 14 g ≈ 92 kcal."
   },
   {
-    "id": "cheese_sauce", "name": "Cheese sauce", "category": "Sauces & Spices", "unit": "g", "per": 100,
-    "kcal": 230, "protein": 4, "carbs": 12, "fat": 18,
+    "id": "cheese_sauce",
+    "name": "Veeba Cheese & Chilli Spread",
+    "category": "Sauces & Spices",
+    "unit": "g",
+    "per": 100,
+    "kcal": 386,
+    "protein": 2,
+    "carbs": 10,
+    "fat": 37,
     "packs": [
-      { "size": 250, "label": "250 g bottle", "price": 110 }
+      {
+        "size": 250,
+        "label": "250 g jar",
+        "price": 99
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
-    "note": "1 tbsp ≈ 15 g ≈ 35 kcal."
+    "pantryEligible": true,
+    "defaultOwned": true,
+    "note": "Label: 386 kcal / 100 g. 1 tbsp ≈ 15 g ≈ 58 kcal. Price approximate."
   },
   {
-    "id": "chilli_oil", "name": "Chilli oil", "category": "Sauces & Spices", "unit": "g", "per": 100,
-    "kcal": 820, "protein": 0.5, "carbs": 2, "fat": 90,
+    "id": "chilli_oil",
+    "name": "Moi Soi Korean Chilli Oil",
+    "category": "Sauces & Spices",
+    "unit": "g",
+    "per": 100,
+    "kcal": 748,
+    "protein": 3,
+    "carbs": 11.9,
+    "fat": 76.4,
     "packs": [
-      { "size": 200, "label": "200 g jar", "price": 160 }
+      {
+        "size": 175,
+        "label": "175 g jar",
+        "price": 202
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
-    "note": "Doubles as the cooking oil. 1 tsp ≈ 5 g ≈ 41 kcal."
+    "pantryEligible": true,
+    "defaultOwned": true,
+    "note": "Label: ~748 kcal / 100 g. Doubles as the cooking fat; 1 tsp ≈ 5 g ≈ 37 kcal. Contains peanut & black bean."
   },
   {
-    "id": "oregano", "name": "Oregano (dried)", "category": "Sauces & Spices", "unit": "g", "per": 100,
-    "kcal": 265, "protein": 9, "carbs": 69, "fat": 4.3,
+    "id": "oregano",
+    "name": "Oregano (dried)",
+    "category": "Sauces & Spices",
+    "unit": "g",
+    "per": 100,
+    "kcal": 265,
+    "protein": 9,
+    "carbs": 69,
+    "fat": 4.3,
     "packs": [
-      { "size": 10, "label": "10 g bottle", "price": 40 }
+      {
+        "size": 10,
+        "label": "10 g bottle",
+        "price": 40
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
+    "pantryEligible": true,
+    "defaultOwned": true,
     "note": "1 tsp ≈ 1 g."
   },
   {
-    "id": "salt", "name": "Salt", "category": "Sauces & Spices", "unit": "g", "per": 100,
-    "kcal": 0, "protein": 0, "carbs": 0, "fat": 0,
+    "id": "salt",
+    "name": "Salt",
+    "category": "Sauces & Spices",
+    "unit": "g",
+    "per": 100,
+    "kcal": 0,
+    "protein": 0,
+    "carbs": 0,
+    "fat": 0,
     "packs": [
-      { "size": 1000, "label": "1 kg pack", "price": 28 }
+      {
+        "size": 1000,
+        "label": "1 kg pack",
+        "price": 28
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
+    "pantryEligible": true,
+    "defaultOwned": true,
     "note": "Iodised."
   },
   {
-    "id": "pepper", "name": "Black pepper", "category": "Sauces & Spices", "unit": "g", "per": 100,
-    "kcal": 251, "protein": 10, "carbs": 64, "fat": 3.3,
+    "id": "pepper",
+    "name": "Black pepper",
+    "category": "Sauces & Spices",
+    "unit": "g",
+    "per": 100,
+    "kcal": 251,
+    "protein": 10,
+    "carbs": 64,
+    "fat": 3.3,
     "packs": [
-      { "size": 50, "label": "50 g", "price": 65 }
+      {
+        "size": 50,
+        "label": "50 g",
+        "price": 65
+      }
     ],
-    "pantryEligible": true, "defaultOwned": true,
+    "pantryEligible": true,
+    "defaultOwned": true,
     "note": "Freshly crushed is best."
   }
 ]

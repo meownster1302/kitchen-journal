@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react';
 import { Clock, RotateCcw, ArrowLeftRight, Check } from 'lucide-react';
 import { Sheet, MacroChips } from './ui.jsx';
+import SauceControls, { sauceValues } from './SauceControls.jsx';
 import { ingMap } from '../lib/store.js';
-import { recipeMacros, formatQty, round } from '../lib/calc.js';
+import { recipeMacros, formatQty, round, SAUCE_IDS } from '../lib/calc.js';
 
 const MULTS = [0.5, 0.75, 1, 1.25, 1.5, 2];
 const MEAL_LABEL = { breakfast: 'Breakfast', lunch: 'Lunch', dinner: 'Dinner' };
@@ -21,7 +22,7 @@ export default function MealDrawer({ open, onClose, day, meal, slot, recipes, ac
   }, [recipes, meal, showAll, mult]);
 
   if (!recipe) return null;
-  const changed = slot.swapped || mult !== 1;
+  const changed = slot.swapped || mult !== 1 || !!slot.sauces;
 
   return (
     <Sheet
@@ -67,10 +68,19 @@ export default function MealDrawer({ open, onClose, day, meal, slot, recipes, ac
         </div>
       </section>
 
+      <div className="mt-5">
+        <SauceControls
+          base={slot.baseRecipe}
+          values={sauceValues(recipe)}
+          mult={mult}
+          onChange={(id, g) => actions.setMeal(day, meal, { sauces: { [id]: g } })}
+        />
+      </div>
+
       <section className="mt-5">
-        <div className="eyebrow mb-2">Ingredients · exact amounts</div>
+        <div className="eyebrow mb-2">Other ingredients · exact amounts</div>
         <ul className="card divide-y divide-line">
-          {recipe.ingredients.map((l) => {
+          {recipe.ingredients.filter((l) => !SAUCE_IDS.includes(l.id)).map((l) => {
             const ing = ingMap[l.id];
             const m = recipeMacros({ ingredients: [l] }, ingMap, mult);
             return (

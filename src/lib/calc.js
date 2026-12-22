@@ -43,6 +43,39 @@ export function recipeMacros(recipe, ingMap, mult = 1) {
  * overrides shape: { Mon: { lunch: { recipeId, mult } } }
  * Returns { Mon: { breakfast: { recipeId, mult, recipe } } }
  */
+export const SAUCES = [
+  { id: 'mayo', step: 5, max: 60, measure: (g) => `${Math.round((g / 14) * 10) / 10} tbsp` },
+  { id: 'cheese_sauce', step: 5, max: 60, measure: (g) => `${Math.round((g / 15) * 10) / 10} tbsp` },
+  { id: 'chilli_oil', step: 1, max: 20, measure: (g) => `${Math.round((g / 5) * 10) / 10} tsp` },
+];
+export const SAUCE_IDS = SAUCES.map((x) => x.id);
+
+/**
+ * Recipe with per-serving sauce grams replaced. sauces = { mayo: 0, cheese_sauce: 20 }.
+ * 0 removes the line; a sauce not in the recipe is appended.
+ */
+export function withSauces(recipe, sauces) {
+  if (!recipe || !sauces || !Object.keys(sauces).length) return recipe;
+  const ingredients = recipe.ingredients
+    .map((l) => (l.id in sauces ? { ...l, qty: sauces[l.id] } : l))
+    .filter((l) => l.qty > 0);
+  for (const [id, qty] of Object.entries(sauces)) {
+    if (qty > 0 && !recipe.ingredients.some((l) => l.id === id)) ingredients.push({ id, qty });
+  }
+  return { ...recipe, ingredients, sauceAdjusted: true, base: recipe };
+}
+
+/** Normalise a sauce override against the recipe defaults; returns undefined if nothing differs. */
+export function diffSauces(recipe, sauces) {
+  if (!recipe || !sauces) return undefined;
+  const out = {};
+  for (const [id, qty] of Object.entries(sauces)) {
+    const def = recipe.ingredients.find((l) => l.id === id)?.qty || 0;
+    if (Math.abs(qty - def) > 1e-9) out[id] = Math.max(0, qty);
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
 export function resolvePlan(basePlan, overrides = {}, recipeMap) {
   const out = {};
   for (const d of DAYS) {
@@ -51,7 +84,12 @@ export function resolvePlan(basePlan, overrides = {}, recipeMap) {
       const o = overrides?.[d]?.[m] || {};
       const recipeId = o.recipeId || basePlan.days[d][m];
       const mult = o.mult ?? 1;
-      out[d][m] = { recipeId, mult, recipe: recipeMap[recipeId] || recipeMap[basePlan.days[d][m]], swapped: !!o.recipeId && o.recipeId !== basePlan.days[d][m] };
+      const baseRecipe = recipeMap[recipeId] || recipeMap[basePlan.days[d][m]];
+      out[d][m] = {
+        recipeId, mult, sauces: o.sauces,
+        recipe: withSauces(baseRecipe, o.sauces), baseRecipe,
+        swapped: !!o.recipeId && o.recipeId !== basePlan.days[d][m],
+      };
     }
   }
   return out;

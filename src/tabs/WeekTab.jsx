@@ -112,6 +112,7 @@ export default function WeekTab({ app }) {
               <div className="flex items-center justify-between">
                 <span className="eyebrow flex items-center gap-1.5"><Icon size={13} /> {label}</span>
                 <span className="flex items-center gap-1.5">
+                  {slot.sauces && <span className="rounded-full bg-sage-soft px-2 py-0.5 text-[10px] font-semibold text-sage">Sauce tweaked</span>}
                   {slot.swapped && <span className="rounded-full bg-terracotta-soft px-2 py-0.5 text-[10px] font-semibold text-terracotta-dark">Swapped</span>}
                   {slot.mult !== 1 && <span className="num rounded-full bg-ink px-2 py-0.5 text-[10px] font-semibold text-canvas">{slot.mult}×</span>}
                   <ChevronRight size={16} className="text-ink-faint transition group-hover:translate-x-0.5" />

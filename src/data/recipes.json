@@ -40,7 +40,7 @@
     ],
     "steps": [
       "Toast the bread on a dry tawa until crisp.",
-      "Warm the chilli oil, soften the onion for 1 min, then soft-scramble the eggs with salt.",
+      "Warm the Korean chilli oil, soften the onion for 1 min, then soft-scramble the eggs with salt.",
       "Pile onto toast, crack pepper over, finish with a drizzle of the oil left in the pan."
     ]
   },
@@ -94,13 +94,13 @@
     ],
     "steps": [
       "Whisk eggs with salt and pepper.",
-      "Sauté onion, capsicum and garlic in chilli oil for 2 min.",
+      "Sauté onion, capsicum and garlic in Korean chilli oil for 2 min.",
       "Pour in eggs, cook on low until just set, fold. Serve with toast."
     ]
   },
   {
     "id": "boiled-egg-mayo-sandwich",
-    "name": "Boiled Egg Mayo Sandwich",
+    "name": "Boiled Egg Cheese-Chilli Sandwich",
     "protein": "egg",
     "meals": [
       "breakfast",
@@ -123,8 +123,8 @@
         "qty": 3
       },
       {
-        "id": "mayo",
-        "qty": 10
+        "id": "cheese_sauce",
+        "qty": 12
       },
       {
         "id": "onion",
@@ -141,7 +141,7 @@
     ],
     "steps": [
       "Use 3 pre-boiled eggs: peel and roughly mash.",
-      "Fold in mayo (measure 10 g — about 2/3 tbsp), finely chopped onion, salt and plenty of pepper.",
+      "Fold in 12 g Veeba cheese & chilli spread (a level tablespoon), finely chopped onion, salt and plenty of pepper.",
       "Spread between bread just before eating so it stays crisp."
     ]
   },
@@ -204,9 +204,9 @@
     ],
     "steps": [
       "Boil pasta in salted water until al dente; keep 2 tbsp pasta water.",
-      "Sizzle garlic in chilli oil, add onion and capsicum for 2 min.",
+      "Sizzle garlic in Korean chilli oil, add onion and capsicum for 2 min.",
       "Scramble the eggs into the pan, toss with pasta, oregano and a splash of pasta water.",
-      "Pack the cheese sauce separately; stir through after reheating."
+      "Pack the cheese & chilli spread separately; stir through after reheating."
     ]
   },
   {
@@ -260,7 +260,7 @@
     ],
     "steps": [
       "Use day-old cooked rice (≈165 g cooked) — fresh rice turns mushy.",
-      "High heat: chilli oil, garlic, onion, capsicum for 1 min.",
+      "High heat: Korean chilli oil, garlic, onion, capsicum for 1 min.",
       "Push aside, scramble eggs, then toss everything with salt and pepper until the rice crackles."
     ]
   },
@@ -318,8 +318,8 @@
     ],
     "steps": [
       "Warm the cooked rice.",
-      "Soften onion and capsicum in chilli oil; add eggs and scramble softly.",
-      "Spoon over rice, drizzle warm cheese sauce, finish with oregano and pepper."
+      "Soften onion and capsicum in Korean chilli oil; add eggs and scramble softly.",
+      "Spoon over rice, drizzle warm cheese & chilli spread, finish with oregano and pepper."
     ]
   },
   {
@@ -368,13 +368,13 @@
       }
     ],
     "steps": [
-      "Jammy-boil 4 eggs (7 min), peel, and marinate in chilli oil + grated garlic + salt overnight.",
+      "Jammy-boil 4 eggs (7 min), peel, and marinate in Korean chilli oil + grated garlic + salt overnight.",
       "Slice over warm rice with raw onion and the marinade spooned on top."
     ]
   },
   {
     "id": "egg-mayo-pasta-salad",
-    "name": "Oregano Egg Mayo Pasta Salad",
+    "name": "Oregano Egg Pasta Salad",
     "protein": "egg",
     "meals": [
       "lunch",
@@ -397,7 +397,7 @@
         "qty": 3
       },
       {
-        "id": "mayo",
+        "id": "cheese_sauce",
         "qty": 12
       },
       {
@@ -424,7 +424,7 @@
     "steps": [
       "Boil pasta, rinse under cold water, drain well.",
       "Chop boiled eggs, capsicum and onion; toss with pasta, oregano, salt and pepper.",
-      "Keep mayo in a small pot; mix in right before eating."
+      "Keep the cheese & chilli spread in a small pot; loosen with a teaspoon of water and mix in right before eating."
     ]
   },
   {
@@ -485,13 +485,13 @@
     ],
     "steps": [
       "Use batch-cooked diced chicken and cooked rice.",
-      "Warm garlic, onion and capsicum in chilli oil, add chicken.",
-      "Stir in cheese sauce with a splash of water until glossy; serve over rice with oregano."
+      "Warm garlic, onion and capsicum in Korean chilli oil, add chicken.",
+      "Stir in cheese & chilli spread with a splash of water until glossy; serve over rice with oregano."
     ]
   },
   {
     "id": "pepper-chicken-mayo-toast",
-    "name": "Pepper Chicken Mayo Toast",
+    "name": "Pepper Chicken Cheese-Chilli Toast",
     "protein": "chicken",
     "meals": [
       "breakfast",
@@ -513,8 +513,8 @@
         "qty": 75
       },
       {
-        "id": "mayo",
-        "qty": 10
+        "id": "cheese_sauce",
+        "qty": 12
       },
       {
         "id": "onion",
@@ -535,7 +535,7 @@
     ],
     "steps": [
       "Shred batch-cooked chicken; toss with pepper and finely chopped onion.",
-      "Toast bread, spread measured mayo, pile chicken on, drizzle chilli oil."
+      "Toast bread, spread the measured cheese & chilli spread, pile chicken on, drizzle Korean chilli oil."
     ]
   },
   {
@@ -592,8 +592,8 @@
     ],
     "steps": [
       "Boil pasta al dente; save a splash of water.",
-      "Sizzle lots of garlic in chilli oil, add capsicum and cooked chicken.",
-      "Toss with pasta, oregano and pasta water; a small spoon of cheese sauce to finish."
+      "Sizzle lots of garlic in Korean chilli oil, add capsicum and cooked chicken.",
+      "Toss with pasta, oregano and pasta water; a small spoon of cheese & chilli spread to finish."
     ]
   },
   {
@@ -641,7 +641,7 @@
       }
     ],
     "steps": [
-      "Fry garlic and onion in chilli oil until golden, toss in cooked chicken.",
+      "Fry garlic and onion in Korean chilli oil until golden, toss in cooked chicken.",
       "Serve over rice, topped with a fried egg cooked fresh."
     ],
     "eggPrep": "fresh"
@@ -699,7 +699,7 @@
       }
     ],
     "steps": [
-      "High heat: chilli oil, garlic, onion, capsicum.",
+      "High heat: Korean chilli oil, garlic, onion, capsicum.",
       "Add day-old rice and cooked chicken; push aside, scramble the egg, toss together."
     ],
     "eggPrep": "scramble"
@@ -748,7 +748,7 @@
       }
     ],
     "steps": [
-      "Warm shredded batch chicken with onion in chilli oil.",
+      "Warm shredded batch chicken with onion in Korean chilli oil.",
       "Add eggs, scramble softly, season, pile onto toast."
     ]
   }

@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Plus, Clock, Trash2, CalendarPlus, Pencil, X } from 'lucide-react';
 import { ingMap, ingredients } from '../lib/store.js';
-import { DAYS, MEALS, recipeMacros, formatQty, round } from '../lib/calc.js';
+import { DAYS, MEALS, recipeMacros, formatQty, round, withSauces, diffSauces, SAUCE_IDS } from '../lib/calc.js';
+import SauceControls, { sauceValues } from '../components/SauceControls.jsx';
 import { MacroChips, Sheet, PillToggle } from '../components/ui.jsx';
 
 const FILTERS = [
@@ -69,6 +70,7 @@ export default function RecipesTab({ app }) {
       </div>
 
       <RecipeDetail
+        key={detail?.id || 'none'}
         recipe={detail}
         onClose={() => setDetail(null)}
         app={app}
@@ -95,8 +97,11 @@ function RecipeDetail({ recipe, onClose, app, onEdit }) {
   const [day, setDay] = useState('Mon');
   const [meal, setMeal] = useState('lunch');
   const [added, setAdded] = useState(false);
+  const [sauceEdits, setSauceEdits] = useState({});
   if (!recipe) return null;
-  const m = recipeMacros(recipe, ingMap);
+  const sauces = diffSauces(recipe, sauceEdits);
+  const eff = withSauces(recipe, sauces);
+  const m = recipeMacros(eff, ingMap);
   return (
     <Sheet
       open={!!recipe}
@@ -108,8 +113,19 @@ function RecipeDetail({ recipe, onClose, app, onEdit }) {
       title={recipe.name}
     >
       <MacroChips m={m} />
-      <ul className="card mt-4 divide-y divide-line">
-        {recipe.ingredients.map((l) => (
+      <div className="mt-4">
+        <SauceControls
+          base={recipe}
+          values={sauceValues(eff)}
+          onChange={(id, g) => {
+            setSauceEdits((cur) => ({ ...cur, [id]: g }));
+            setAdded(false);
+          }}
+        />
+      </div>
+      <div className="eyebrow mb-2 mt-5">Other ingredients</div>
+      <ul className="card divide-y divide-line">
+        {recipe.ingredients.filter((l) => !SAUCE_IDS.includes(l.id)).map((l) => (
           <li key={l.id} className="flex justify-between px-3.5 py-2.5 text-sm">
             <span>{ingMap[l.id].name}</span>
             <span className="num font-semibold">{formatQty(l.qty, ingMap[l.id].unit)}</span>
@@ -128,7 +144,7 @@ function RecipeDetail({ recipe, onClose, app, onEdit }) {
       )}
 
       <div className="card-light mt-5 p-3.5">
-        <div className="eyebrow mb-2 flex items-center gap-1.5"><CalendarPlus size={12} /> Put it in {app.state.week === 'A' ? 'Week A' : 'Week B'}</div>
+        <div className="eyebrow mb-2 flex items-center gap-1.5"><CalendarPlus size={12} /> Put it in {app.state.week === 'A' ? 'Week A' : 'Week B'}{sauces && <span className="normal-case tracking-normal text-sage"> · with your sauce changes</span>}</div>
         <div className="flex gap-2">
           <select className="field" value={day} onChange={(e) => { setDay(e.target.value); setAdded(false); }}>
             {DAYS.map((d) => <option key={d}>{d}</option>)}
@@ -138,7 +154,7 @@ function RecipeDetail({ recipe, onClose, app, onEdit }) {
           </select>
           <button
             onClick={() => {
-              app.actions.setMeal(day, meal, { recipeId: recipe.id });
+              app.actions.setMeal(day, meal, { recipeId: recipe.id, sauces: sauces || {} });
               setAdded(true);
             }}
             className={`shrink-0 rounded-xl px-4 text-sm font-semibold text-canvas transition ${added ? 'bg-sage' : 'bg-ink'}`}
